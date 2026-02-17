@@ -1,0 +1,257 @@
+/* ========== RESET ========== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== BODY ========== */
+body{
+    background:#f6f7f9;
+    color:#333;
+}
+
+/* ========== NAVBAR ========== */
+.navbar{
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* LOGO */
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:70px;      /* 🔥 logo perusa */
+    height:auto;
+}
+
+/* NAV LINKS */
+.nav-links{
+    list-style:none;     /* 🔥 bullet remove */
+    display:flex;        /* 🔥 one line */
+    align-items:center;
+    gap:22px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links li{
+    list-style:none;
+}
+
+.nav-links li a{
+    text-decoration:none;
+    color:#333;
+    padding:8px 18px;
+    border-radius:20px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links li a.active{
+    background:#ff6600;
+    color:#fff;
+}
+
+.nav-links li a:hover{
+    background:#ffe0cc;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn{
+    background:#ff6600;
+    color:#fff;
+    padding:8px 20px;
+    border-radius:20px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* ========== HERO SECTION ========== */
+.hero{
+    width:85%;
+    margin:40px auto;
+    background:#fff;
+    padding:50px 30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+.hero h1{
+    font-size:36px;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+/* SEARCH BOX */
+.search-box{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    padding:12px;
+    width:240px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.search-box button{
+    padding:12px 26px;
+    background:#ff6600;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.search-box button:hover{
+    background:#e65c00;
+}
+
+/* ========== DASHBOARD GRID ========== */
+.dashboard{
+    width:85%;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns: repeat(5, 1fr); /* 🔥 5 cards top row */
+    gap:30px;
+}
+
+/* CARD STYLE */
+.card{
+    background:#fff;
+    padding:28px 22px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    color:#ff6600;
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#555;
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    background:#ff6600;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#e65c00;
+}
+
+/* ========== TOTAL RESUME COUNT STYLE ========== */
+.dashboard .card:nth-child(2){
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.dashboard .card:nth-child(2) p:first-child{
+    font-size:32px;
+    font-weight:700;
+    color:#ff6600;
+}
+
+/* ========== POST JOB CENTER FIX ========== */
+.dashboard .card:last-child{
+    grid-column: 3 / 4;   /* 🔥 exact center */
+}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:1024px){
+    .dashboard{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .dashboard .card:last-child{
+        grid-column:auto;
+    }
+}
+
+@media(max-width:600px){
+    .dashboard{
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== TOTAL RESUMES CARD EXACT FIX ===== */
+.dashboard .card:nth-child(2){
+    text-align:center;
+    padding:30px 20px;
+}
+
+.dashboard .card:nth-child(2) h3{
+    color:#ff6600;
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.dashboard .card:nth-child(2) .count{
+    font-size:32px;
+    font-weight:700;
+    color:#ff6600;
+    margin-bottom:8px;
+}
+
+.dashboard .card:nth-child(2) p{
+    font-size:14px;
+    color:#555;
+}
+.dashboard{
+    display: flex;
+    flex-wrap: nowrap;          /* 🔥 important */
+    justify-content: center;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1400px;          /* 🔥 wide */
+}
+
+.dashboard .card{
+    width: 220px;               /* 🔥 same width */
+    min-height: 200px;
+    background: #fff;
+    padding: 22px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+.dashboard .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* 🔥 content center */
+    align-items: center;
+    padding: 30px 20px;        /* 🔥 space add */
+    min-height: 240px;         /* 🔥 equal height */
+}

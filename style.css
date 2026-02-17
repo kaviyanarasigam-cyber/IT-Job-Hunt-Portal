@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ===== HIDE CHECKBOX ===== */
+#toggle{
+    display:none;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container{
+    width:700px;
+    height:400px;
+    background:#ffffff;
+    border-radius:20px;
+    position:relative;
+    overflow:hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* ===== COMMON FORM ===== */
+.form{
+    width:50%;
+    height:100%;
+    position:absolute;
+    top:0;
+    padding:50px;
+    transition:0.6s;
+}
+
+.form h2{
+    margin-bottom:18px;
+    font-size:26px;
+}
+
+.form input,
+.form select{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    outline:none;
+}
+
+.form button{
+    width:100%;
+    padding:10px;
+    margin-top:12px;
+    background:#ff6600;
+    border:none;
+    color:#fff;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.form button:hover{
+    background:#e65c00;
+}
+
+.form p{
+    margin-top:14px;
+    font-size:14px;
+}
+
+.form label{
+    color:#ff6600;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ===== LOGIN DEFAULT ===== */
+.login{
+    left:0;
+}
+
+/* ===== REGISTER (ALIGNMENT FIX) ===== */
+.register{
+    right:-50%;
+    padding-top:20px;   /* 🔥 register mela varum */
+}
+
+/* ===== OVERLAY ===== */
+.overlay{
+    width:50%;
+    height:100%;
+    background: linear-gradient(135deg,#ff7a18,#ffb347);
+    position:absolute;
+    left:50%;
+    top:0;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    transition:0.6s;
+}
+
+.overlay h1{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.overlay p{
+    font-size:18px;
+}
+
+/* ===== TOGGLE EFFECT ===== */
+#toggle:checked ~ .login{
+    left:-50%;
+}
+
+#toggle:checked ~ .register{
+    right:0;
+}
+
+#toggle:checked ~ .overlay{
+    left:0;
+}
+
+/* ===== FORCE LOGIN AS DEFAULT ===== */
+.login{
+    left:0;
+}
+
+.register{
+    right:-50%;
+}
+
+.overlay{
+    left:50%;
+}
